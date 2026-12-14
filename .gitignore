@@ -25,3 +25,5 @@ desktop.ini
 .vscode/*
 !.vscode/extensions.json
 *.log
+
+*.exe
